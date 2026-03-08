@@ -87,7 +87,7 @@ Dataset is automatically split:
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone <check the url>
+git clone https://github.com/srajan-kush/pipe-damaged-detection.git
 cd pipe_damage_detection
 ```
 
@@ -212,8 +212,7 @@ Inference Speed:
 
 # 🧑‍💻 Author
 
-**Srajan Kushwaha**  
-AI/ML Enthusiast | Full Stack Developer  
+**Srajan Kushwaha**    
 IIITDM Kurnool  
 
 ---
